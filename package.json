@@ -1,0 +1,15 @@
+{
+  "name": "faso-dev-landing",
+  "version": "1.0.0",
+  "description": "Landing page for faso.dev - Empowering West African Developers",
+  "main": "index.html",
+  "scripts": {
+    "dev": "bun run --hot src/js/main.js",
+    "build": "bun build src/js/main.js --outdir=public/js --minify",
+    "lint": "echo 'Linting placeholder'",
+    "test": "echo 'Tests placeholder'"
+  },
+  "keywords": ["west-africa", "developers", "landing-page", "faso"],
+  "author": "faso.dev",
+  "license": "MIT"
+}

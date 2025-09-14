@@ -1,0 +1,33 @@
+<svg width="150" height="40" viewBox="0 0 150 40" xmlns="http://www.w3.org/2000/svg">
+  <!-- faso.dev logo with West African design elements -->
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#2D5A27;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#264653;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle representing unity -->
+  <circle cx="20" cy="20" r="18" fill="url(#logoGradient)" opacity="0.1"/>
+
+  <!-- Stylized "f" representing faso -->
+  <path d="M8 12h8v3h-5v3h4v3h-4v6h-3V12z" fill="url(#logoGradient)"/>
+
+  <!-- Dot representing connection -->
+  <circle cx="32" cy="28" r="2.5" fill="#F4A259"/>
+
+  <!-- Text: faso.dev -->
+  <text x="42" y="18" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#2D5A27">
+    faso
+  </text>
+  <text x="42" y="32" font-family="system-ui, sans-serif" font-size="12" font-weight="400" fill="#666">
+    .dev
+  </text>
+
+  <!-- African pattern accent -->
+  <pattern id="africaPattern" patternUnits="userSpaceOnUse" width="4" height="4">
+    <rect width="4" height="4" fill="none"/>
+    <path d="m0,4l4,-4M-1,1l2,-2M3,5l2,-2" stroke="#F4A259" stroke-width="0.5" opacity="0.3"/>
+  </pattern>
+  <rect x="85" y="12" width="60" height="16" fill="url(#africaPattern)"/>
+</svg>

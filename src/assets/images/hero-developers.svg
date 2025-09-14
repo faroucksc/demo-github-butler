@@ -1,0 +1,87 @@
+<svg width="500" height="400" viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Hero illustration: West African developers collaborating -->
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E9C46A;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#F4A259;stop-opacity:0.1" />
+    </linearGradient>
+    <linearGradient id="groundGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2D5A27;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#264653;stop-opacity:0.1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="500" height="250" fill="url(#skyGradient)"/>
+  <rect y="250" width="500" height="150" fill="url(#groundGradient)"/>
+
+  <!-- Stylized baobab tree (African symbol) -->
+  <path d="M150,250 Q140,200 130,180 Q125,160 135,150 Q145,140 155,150 Q165,160 160,180 Q155,200 150,250"
+        fill="#2D5A27" opacity="0.6"/>
+  <circle cx="135" cy="150" r="15" fill="#2D5A27" opacity="0.4"/>
+  <circle cx="155" cy="145" r="12" fill="#2D5A27" opacity="0.4"/>
+
+  <!-- Code elements floating in background -->
+  <text x="50" y="100" font-family="monospace" font-size="12" fill="#264653" opacity="0.3">
+    &lt;/&gt;
+  </text>
+  <text x="400" y="80" font-family="monospace" font-size="14" fill="#2D5A27" opacity="0.3">
+    { }
+  </text>
+  <text x="380" y="180" font-family="monospace" font-size="10" fill="#F4A259" opacity="0.4">
+    function()
+  </text>
+
+  <!-- Laptop -->
+  <rect x="200" y="280" width="100" height="60" rx="5" fill="#333" stroke="#264653" stroke-width="2"/>
+  <rect x="205" y="285" width="90" height="50" fill="#000"/>
+  <rect x="210" y="290" width="80" height="35" fill="#2D5A27" opacity="0.8"/>
+
+  <!-- Code on laptop screen -->
+  <text x="215" y="305" font-family="monospace" font-size="6" fill="#E9C46A">
+    const dev = {
+  </text>
+  <text x="215" y="315" font-family="monospace" font-size="6" fill="#F4A259">
+      location: 'West Africa'
+  </text>
+  <text x="215" y="320" font-family="monospace" font-size="6" fill="#E9C46A">
+    };
+  </text>
+
+  <!-- Laptop base -->
+  <rect x="190" y="340" width="120" height="5" rx="2" fill="#333"/>
+
+  <!-- Developer figures (simplified, respectful representation) -->
+
+  <!-- Developer 1 -->
+  <circle cx="180" cy="240" r="15" fill="#8B4513" opacity="0.8"/> <!-- Head -->
+  <rect x="175" y="255" width="10" height="20" fill="#F4A259" opacity="0.8"/> <!-- Body/shirt -->
+  <rect x="172" y="275" width="4" height="15" fill="#2D5A27"/> <!-- Leg -->
+  <rect x="180" y="275" width="4" height="15" fill="#2D5A27"/> <!-- Leg -->
+  <rect x="168" y="260" width="8" height="3" fill="#8B4513" opacity="0.8"/> <!-- Arm -->
+
+  <!-- Developer 2 -->
+  <circle cx="320" cy="245" r="15" fill="#D2691E" opacity="0.8"/> <!-- Head -->
+  <rect x="315" y="260" width="10" height="20" fill="#264653" opacity="0.8"/> <!-- Body/shirt -->
+  <rect x="312" y="280" width="4" height="15" fill="#333"/> <!-- Leg -->
+  <rect x="320" y="280" width="4" height="15" fill="#333"/> <!-- Leg -->
+  <rect x="326" y="265" width="8" height="3" fill="#D2691E" opacity="0.8"/> <!-- Arm pointing -->
+
+  <!-- Connection lines between developers and laptop (collaboration) -->
+  <path d="M185,250 Q240,260 200,280" stroke="#F4A259" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M315,255 Q270,265 300,280" stroke="#F4A259" stroke-width="2" fill="none" opacity="0.6"/>
+
+  <!-- African pattern border at bottom -->
+  <pattern id="borderPattern" patternUnits="userSpaceOnUse" width="20" height="10">
+    <rect width="20" height="10" fill="none"/>
+    <path d="M0,5 Q5,0 10,5 Q15,10 20,5" stroke="#F4A259" stroke-width="1.5" fill="none" opacity="0.5"/>
+  </pattern>
+  <rect x="0" y="390" width="500" height="10" fill="url(#borderPattern)"/>
+
+  <!-- Accessibility: Hidden text for screen readers -->
+  <text x="-9999" y="-9999" font-size="1">
+    Illustration of West African developers collaborating on technology projects using laptops,
+    with traditional African baobab tree and geometric patterns in the background,
+    representing the blend of traditional culture and modern technology.
+  </text>
+</svg>

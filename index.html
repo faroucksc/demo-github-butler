@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" data-traceability="FASO-LP-001">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Empowering West African developers with tools, resources, and community support">
+    <meta name="keywords" content="West Africa, developers, programming, community, tools, resources">
+    <title>faso.dev - Empowering West African Developers</title>
+
+    <!-- Performance optimizations -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="//fonts.gstatic.com">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="src/css/main.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="src/assets/favicon.ico">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="faso.dev - Empowering West African Developers">
+    <meta property="og:description" content="Tools and resources to augment your development journey across West Africa">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://faso.dev">
+
+    <!-- Analytics placeholder for privacy-first tracking -->
+    <script>
+        window.fasoAnalytics = {
+            track: function(event, data) {
+                console.log('Analytics:', event, data);
+            }
+        };
+    </script>
+</head>
+
+<body class="font-system">
+    <!-- Header Section - FASO-HDR-001 -->
+    <header class="header" data-traceability="FASO-HDR-001" role="banner">
+        <nav class="nav-container" aria-label="Main navigation">
+            <div class="nav-brand">
+                <img src="src/assets/images/logo.svg" alt="faso.dev logo" class="logo" width="150" height="40">
+            </div>
+
+            <ul class="nav-menu" role="menubar">
+                <li role="none"><a href="#home" role="menuitem" data-i18n="nav.home">Home</a></li>
+                <li role="none"><a href="#tools" role="menuitem" data-i18n="nav.tools">Tools</a></li>
+                <li role="none"><a href="#community" role="menuitem" data-i18n="nav.community">Community</a></li>
+                <li role="none"><a href="#resources" role="menuitem" data-i18n="nav.resources">Resources</a></li>
+                <li role="none"><a href="#contact" role="menuitem" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <select class="language-selector" aria-label="Select language" onchange="switchLanguage(this.value)">
+                    <option value="en">English</option>
+                    <option value="fr">Français</option>
+                </select>
+
+                <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section - FASO-HERO-001 -->
+    <section class="hero" data-traceability="FASO-HERO-001" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-headline" data-i18n="hero.headline">
+                    Empowering West African Developers
+                </h1>
+                <p class="hero-subheadline" data-i18n="hero.subheadline">
+                    Tools and resources to augment your development journey across West Africa
+                </p>
+                <button class="cta-button primary"
+                        onclick="fasoAnalytics.track('cta_hero_primary', {section: 'hero'})"
+                        data-i18n="hero.cta">
+                    Get Started
+                </button>
+            </div>
+            <div class="hero-visual">
+                <img src="src/assets/images/hero-developers.svg"
+                     alt="West African developers collaborating on technology projects"
+                     class="hero-image"
+                     loading="eager">
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section - FASO-TOOLS-001 -->
+    <section class="tools-section" data-traceability="FASO-TOOLS-001" id="tools">
+        <div class="container">
+            <h2 class="section-title" data-i18n="tools.title">Developer Tools & Services</h2>
+
+            <div class="tools-grid">
+                <div class="tool-card" onclick="fasoAnalytics.track('tool_category_click', {category: 'development_environment'})">
+                    <div class="tool-icon" aria-hidden="true">💻</div>
+                    <h3 data-i18n="tools.dev_env.title">Development Environment</h3>
+                    <p data-i18n="tools.dev_env.description">Cloud-based IDEs optimized for African connectivity</p>
+                </div>
+
+                <div class="tool-card" onclick="fasoAnalytics.track('tool_category_click', {category: 'collaboration_platform'})">
+                    <div class="tool-icon" aria-hidden="true">🤝</div>
+                    <h3 data-i18n="tools.collaboration.title">Collaboration Platform</h3>
+                    <p data-i18n="tools.collaboration.description">Connect with developers across West Africa</p>
+                </div>
+
+                <div class="tool-card" onclick="fasoAnalytics.track('tool_category_click', {category: 'learning_resources'})">
+                    <div class="tool-icon" aria-hidden="true">📚</div>
+                    <h3 data-i18n="tools.learning.title">Learning Resources</h3>
+                    <p data-i18n="tools.learning.description">Curated content in English and French</p>
+                </div>
+
+                <div class="tool-card" onclick="fasoAnalytics.track('tool_category_click', {category: 'mentorship_network'})">
+                    <div class="tool-icon" aria-hidden="true">🎯</div>
+                    <h3 data-i18n="tools.mentorship.title">Mentorship Network</h3>
+                    <p data-i18n="tools.mentorship.description">Connect with experienced African tech leaders</p>
+                </div>
+
+                <div class="tool-card" onclick="fasoAnalytics.track('tool_category_click', {category: 'project_showcase'})">
+                    <div class="tool-icon" aria-hidden="true">🚀</div>
+                    <h3 data-i18n="tools.showcase.title">Project Showcase</h3>
+                    <p data-i18n="tools.showcase.description">Display your work to the African tech community</p>
+                </div>
+
+                <div class="tool-card" onclick="fasoAnalytics.track('tool_category_click', {category: 'career_opportunities'})">
+                    <div class="tool-icon" aria-hidden="true">💼</div>
+                    <h3 data-i18n="tools.career.title">Career Opportunities</h3>
+                    <p data-i18n="tools.career.description">Job board focused on West African markets</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section - FASO-COMM-001 -->
+    <section class="community-section" data-traceability="FASO-COMM-001" id="community">
+        <div class="container">
+            <h2 class="section-title" data-i18n="community.title">Growing West African Developer Community</h2>
+
+            <div class="stats-container">
+                <div class="stat-card" data-tracking="stat_developers">
+                    <div class="stat-number" data-count="2500">2,500+</div>
+                    <div class="stat-label" data-i18n="community.stats.developers">Active Developers</div>
+                </div>
+
+                <div class="stat-card" data-tracking="stat_countries">
+                    <div class="stat-number" data-count="15">15</div>
+                    <div class="stat-label" data-i18n="community.stats.countries">Countries Represented</div>
+                </div>
+
+                <div class="stat-card" data-tracking="stat_projects">
+                    <div class="stat-number" data-count="800">800+</div>
+                    <div class="stat-label" data-i18n="community.stats.projects">Projects Completed</div>
+                </div>
+            </div>
+
+            <div class="testimonials-container">
+                <div class="testimonial active" data-testimonial="0">
+                    <blockquote data-i18n="community.testimonial1.quote">
+                        "faso.dev connected me with mentors who understand the unique challenges of developing in West Africa."
+                    </blockquote>
+                    <cite data-i18n="community.testimonial1.author">- Aminata K., Full-Stack Developer, Senegal</cite>
+                </div>
+
+                <div class="testimonial" data-testimonial="1">
+                    <blockquote data-i18n="community.testimonial2.quote">
+                        "The bilingual resources made learning accessible in my native language while building global skills."
+                    </blockquote>
+                    <cite data-i18n="community.testimonial2.author">- Ibrahim D., Mobile Developer, Burkina Faso</cite>
+                </div>
+
+                <div class="testimonial" data-testimonial="2">
+                    <blockquote data-i18n="community.testimonial3.quote">
+                        "Through faso.dev, I found opportunities that value African talent and perspective."
+                    </blockquote>
+                    <cite data-i18n="community.testimonial3.author">- Grace A., DevOps Engineer, Ghana</cite>
+                </div>
+
+                <div class="testimonial-dots">
+                    <button class="dot active" onclick="showTestimonial(0)" aria-label="Show testimonial 1"></button>
+                    <button class="dot" onclick="showTestimonial(1)" aria-label="Show testimonial 2"></button>
+                    <button class="dot" onclick="showTestimonial(2)" aria-label="Show testimonial 3"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section - FASO-RES-001 -->
+    <section class="resources-section" data-traceability="FASO-RES-001" id="resources">
+        <div class="container">
+            <h2 class="section-title" data-i18n="resources.title">Resources & Learning Paths</h2>
+
+            <div class="resources-grid">
+                <div class="resource-category">
+                    <h3 data-i18n="resources.tutorials.title">Tutorials</h3>
+                    <p data-i18n="resources.tutorials.description">Beginner-friendly guides in English and French</p>
+                    <button class="resource-btn" onclick="fasoAnalytics.track('resource_access', {type: 'tutorials'})">
+                        <span data-i18n="resources.explore">Explore</span>
+                    </button>
+                </div>
+
+                <div class="resource-category">
+                    <h3 data-i18n="resources.documentation.title">Documentation</h3>
+                    <p data-i18n="resources.documentation.description">Comprehensive searchable technical docs</p>
+                    <button class="resource-btn" onclick="fasoAnalytics.track('resource_access', {type: 'documentation'})">
+                        <span data-i18n="resources.explore">Explore</span>
+                    </button>
+                </div>
+
+                <div class="resource-category">
+                    <h3 data-i18n="resources.examples.title">Code Examples</h3>
+                    <p data-i18n="resources.examples.description">Practical applications with GitHub integration</p>
+                    <button class="resource-btn" onclick="fasoAnalytics.track('resource_access', {type: 'code_examples'})">
+                        <span data-i18n="resources.explore">Explore</span>
+                    </button>
+                </div>
+
+                <div class="resource-category">
+                    <h3 data-i18n="resources.webinars.title">Webinars</h3>
+                    <p data-i18n="resources.webinars.description">Live sessions with timezone consideration</p>
+                    <button class="resource-btn" onclick="fasoAnalytics.track('resource_access', {type: 'webinars'})">
+                        <span data-i18n="resources.explore">Explore</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section - FASO-FTR-001 -->
+    <footer class="footer" data-traceability="FASO-FTR-001" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 data-i18n="footer.company.title">faso.dev</h4>
+                    <p data-i18n="footer.company.description">Empowering developers across West Africa with tools, community, and opportunities.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter" class="social-link">
+                            <span aria-hidden="true">🐦</span>
+                        </a>
+                        <a href="#" aria-label="LinkedIn" class="social-link">
+                            <span aria-hidden="true">💼</span>
+                        </a>
+                        <a href="#" aria-label="GitHub" class="social-link">
+                            <span aria-hidden="true">🐙</span>
+                        </a>
+                        <a href="#" aria-label="Discord" class="social-link">
+                            <span aria-hidden="true">💬</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-i18n="footer.platform.title">Platform</h4>
+                    <ul class="footer-links">
+                        <li><a href="#tools" data-i18n="footer.platform.tools">Tools</a></li>
+                        <li><a href="#community" data-i18n="footer.platform.community">Community</a></li>
+                        <li><a href="#" data-i18n="footer.platform.pricing">Pricing</a></li>
+                        <li><a href="#" data-i18n="footer.platform.api">API</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-i18n="footer.resources.title">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#resources" data-i18n="footer.resources.tutorials">Tutorials</a></li>
+                        <li><a href="#" data-i18n="footer.resources.docs">Documentation</a></li>
+                        <li><a href="#" data-i18n="footer.resources.blog">Blog</a></li>
+                        <li><a href="#" data-i18n="footer.resources.changelog">Changelog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-i18n="footer.support.title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#contact" data-i18n="footer.support.contact">Contact</a></li>
+                        <li><a href="#" data-i18n="footer.support.help">Help Center</a></li>
+                        <li><a href="#" data-i18n="footer.support.privacy">Privacy</a></li>
+                        <li><a href="#" data-i18n="footer.support.terms">Terms</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section newsletter-section">
+                    <h4 data-i18n="footer.newsletter.title">Stay Updated</h4>
+                    <p data-i18n="footer.newsletter.description">Get the latest news and resources for West African developers.</p>
+                    <form class="newsletter-form" onsubmit="handleNewsletterSignup(event)">
+                        <input type="email"
+                               placeholder="Enter your email"
+                               data-i18n-placeholder="footer.newsletter.placeholder"
+                               aria-label="Email address for newsletter"
+                               required>
+                        <button type="submit" data-i18n="footer.newsletter.subscribe">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 faso.dev. <span data-i18n="footer.copyright">All rights reserved.</span></p>
+                <p data-i18n="footer.location">Proudly serving West African developers from Ouagadougou to Lagos.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="src/js/main.js"></script>
+    <script>
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            fasoAnalytics.track('landing_page_view', {
+                timestamp: new Date().toISOString(),
+                language: document.documentElement.lang
+            });
+        });
+    </script>
+</body>
+</html>
